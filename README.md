@@ -4,7 +4,7 @@ This repository contains PyTorch implementations of foundational deep learning a
 
 ---
 
-## 🚀 Repository Structure
+##  Repository Structure
 
 The project is structured into three main parts, coordinated by a global execution script:
 
@@ -20,7 +20,7 @@ The project is structured into three main parts, coordinated by a global executi
 
 ---
 
-## 🛠️ Implementations Overview
+##  Implementations Overview
 
 ### Part 1: Tabular Data Classification (MLP)
 * **Dataset**: Breast Cancer Wisconsin (Diagnostic) Dataset (tabular, binary classification).
@@ -51,7 +51,7 @@ The project is structured into three main parts, coordinated by a global executi
 
 ---
 
-## 📈 Visualizations & Results
+##  Visualizations & Results
 
 Training scripts generate several performance figures saved automatically in the `figures/` directory:
 - **`figures/mlp_loss_curve.png`**: Training and validation cross-entropy loss over epochs.
@@ -61,7 +61,7 @@ Training scripts generate several performance figures saved automatically in the
 
 ---
 
-## 🏃 Run the Project
+##  Run the Project
 
 ### Prerequisites
 Make sure PyTorch and other required libraries are installed:
